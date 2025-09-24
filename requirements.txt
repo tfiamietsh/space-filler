@@ -1,2 +1,3 @@
 pandas
 pymorphy3
+tqdm
